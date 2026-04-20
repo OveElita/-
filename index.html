@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Шиномонтаж | БраунТайр</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Шапка сайта -->
+<header class="header">
+    <div class="container header__container">
+        <div class="logo">
+            <i class="fas fa-wrench logo__icon"></i>
+            <span class="logo__text">Браун<span>Тайр</span></span>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+                <li class="nav__item"><a href="#prices" class="nav__link">Цены</a></li>
+                <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+                <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="header__phone">
+            <a href="tel:+74951234567" class="phone-link"><i class="fas fa-phone-alt"></i> +7 (495) 123-45-67</a>
+            <span class="worktime"><i class="far fa-clock"></i> Ежедневно 09:00–21:00</span>
+        </div>
+    </div>
+</header>
+
+<!-- Главный экран Hero -->
+<section class="hero">
+    <div class="container hero__container">
+        <div class="hero__content">
+            <div class="hero__badge">
+                <i class="fas fa-certificate"></i> Профессиональный шиномонтаж с 2010 года
+            </div>
+            <h1 class="hero__title">Шиномонтаж <span class="accent">на совесть</span> в БраунТайр</h1>
+            <p class="hero__desc">Качественная замена, балансировка и ремонт шин любых диаметров. Работаем с легковыми, внедорожниками и микроавтобусами.</p>
+            <div class="hero__features">
+                <div class="hero-feature"><i class="fas fa-tachometer-alt"></i> Экспресс-замена за 20 мин</div>
+                <div class="hero-feature"><i class="fas fa-shield-alt"></i> Гарантия 6 месяцев</div>
+                <div class="hero-feature"><i class="fas fa-euro-sign"></i> Цены от 200 ₽</div>
+            </div>
+            <a href="#contacts" class="btn btn--primary"><i class="fas fa-calendar-check"></i> Записаться онлайн</a>
+        </div>
+        <div class="hero__image">
+            <div class="hero__image-deco">
+                <i class="fas fa-car-side"></i>
+                <i class="fas fa-tire"></i>
+                <i class="fas fa-tools"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Услуги -->
+<section id="services" class="services section">
+    <div class="container">
+        <div class="section__header">
+            <h2 class="section__title">Наши услуги</h2>
+            <p class="section__subtitle">Полный спектр работ для вашего автомобиля</p>
+        </div>
+        <div class="services__grid">
+            <div class="service-card">
+                <div class="service-card__icon"><i class="fas fa-exchange-alt"></i></div>
+                <h3 class="service-card__title">Замена шин</h3>
+                <p class="service-card__desc">Демонтаж и монтаж шин любой сложности, бережное отношение к дискам.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-card__icon"><i class="fas fa-balance-scale"></i></div>
+                <h3 class="service-card__title">Балансировка колёс</h3>
+                <p class="service-card__desc">Высокоточная балансировка на современном оборудовании.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-card__icon"><i class="fas fa-wrench"></i></div>
+                <h3 class="service-card__title">Ремонт покрышек</h3>
+                <p class="service-card__desc">Ремонт проколов, боковых порезов, грибки и жгуты — надёжно.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-card__icon"><i class="fas fa-snowplow"></i></div>
+                <h3 class="service-card__title">Ошиповка шин</h3>
+                <p class="service-card__desc">Качественная ошиповка и доошиповка любых зимних шин.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-card__icon"><i class="fas fa-truck"></i></div>
+                <h3 class="service-card__title">Грузовой шиномонтаж</h3>
+                <p class="service-card__desc">Спецоборудование для грузовиков и микроавтобусов.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-card__icon"><i class="fas fa-wind"></i></div>
+                <h3 class="service-card__title">Подкачка азотом</h3>
+                <p class="service-card__desc">Стабильное давление, защита дисков от коррозии.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Цены -->
+<section id="prices" class="prices section section--brown">
+    <div class="container">
+        <div class="section__header">
+            <h2 class="section__title">Прайс-лист</h2>
+            <p class="section__subtitle">Доступные цены без скрытых доплат</p>
+        </div>
+        <div class="prices__wrapper">
+            <table class="prices__table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th>R13–R16</th>
+                        <th>R17–R19</th>
+                        <th>R20+ / груз.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Снятие / установка колеса</td><td>200 ₽</td><td>250 ₽</td><td>400 ₽</td></tr>
+                    <tr><td>Демонтаж / монтаж шины</td><td>300 ₽</td><td>400 ₽</td><td>600 ₽</td></tr>
+                    <tr><td>Балансировка колеса</td><td>250 ₽</td><td>350 ₽</td><td>500 ₽</td></tr>
+                    <tr><td>Ремонт прокола</td><td>400 ₽</td><td>500 ₽</td><td>700 ₽</td></tr>
+                    <tr><td>Ошиповка колеса</td><td>350 ₽</td><td>450 ₽</td><td>650 ₽</td></tr>
+                    <tr><td>Сезонное хранение (4 шины)</td><td colspan="3">2 500 ₽ / сезон</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="prices__note">
+            <i class="fas fa-tag"></i> Скидка 10% при комплексной замене 4 колёс
+        </div>
+    </div>
+</section>
+
+<!-- О нас -->
+<section id="about" class="about section">
+    <div class="container about__container">
+        <div class="about__content">
+            <h2 class="section__title">О мастерской</h2>
+            <p class="about__text">БраунТайр — это команда профессионалов с 15-летним опытом. Мы ценим каждого клиента и делаем работу, на которую можно положиться.</p>
+            <div class="about__list">
+                <div class="about-item"><i class="fas fa-check-circle"></i> Современное оборудование Hunter, Sice</div>
+                <div class="about-item"><i class="fas fa-check-circle"></i> Расходные материалы премиум-класса</div>
+                <div class="about-item"><i class="fas fa-check-circle"></i> Уютная зона ожидания с Wi-Fi и кофе</div>
+                <div class="about-item"><i class="fas fa-check-circle"></i> Гарантия на все виды работ</div>
+            </div>
+        </div>
+        <div class="about__stats">
+            <div class="stat-card">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">лет опыта</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">30к+</span>
+                <span class="stat-label">довольных клиентов</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">20 мин</span>
+                <span class="stat-label">среднее время замены</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">4.9</span>
+                <span class="stat-label">рейтинг</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Контакты -->
+<section id="contacts" class="contacts section section--lightbrown">
+    <div class="container contacts__container">
+        <div class="contacts__info">
+            <h2 class="section__title">Контакты</h2>
+            <p class="contacts__desc">Приезжайте или звоните — работаем без выходных</p>
+            <div class="contacts__details">
+                <div class="contact-row">
+                    <i class="fas fa-map-marker-alt contact-icon"></i>
+                    <span>г. Москва, ул. Шинная, д. 15 (м. Тёплый Стан)</span>
+                </div>
+                <div class="contact-row">
+                    <i class="fas fa-phone-alt contact-icon"></i>
+                    <a href="tel:+74951234567" class="contact-link">+7 (495) 123-45-67</a>
+                </div>
+                <div class="contact-row">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <a href="mailto:info@brauntyre.ru" class="contact-link">info@brauntyre.ru</a>
+                </div>
+                <div class="contact-row">
+                    <i class="far fa-clock contact-icon"></i>
+                    <span>Пн–Вс: 09:00 – 21:00, без перерывов</span>
+                </div>
+            </div>
+            <div class="socials">
+                <span class="socials__label">Мы в соцсетях:</span>
+                <div class="socials__icons">
+                    <span class="social-icon"><i class="fab fa-whatsapp"></i> WhatsApp</span>
+                    <span class="social-icon"><i class="fab fa-telegram"></i> Telegram</span>
+                    <span class="social-icon"><i class="fab fa-instagram"></i> Instagram</span>
+                </div>
+            </div>
+        </div>
+        <div class="contacts__map">
+            <div class="fake-map">
+                <div class="fake-map__pin">
+                    <i class="fas fa-map-pin"></i> БраунТайр
+                </div>
+                <div class="fake-map__address">ул. Шинная, 15</div>
+                <div class="fake-map__deco"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Футер -->
+<footer class="footer">
+    <div class="container footer__container">
+        <div class="footer__copy">
+            <i class="far fa-copyright"></i> 2025 БраунТайр — Профессиональный шиномонтаж
+        </div>
+        <div class="footer__links">
+            <a href="#" class="footer__link">Политика конфиденциальности</a>
+            <a href="#" class="footer__link">Пользовательское соглашение</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
